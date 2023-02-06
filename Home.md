@@ -11,3 +11,5 @@ To plot a slope field, the x-y plane is divided into a grid of evenly-spaced poi
 The resulting plot is a graphical representation of the solutions to the equation, with arrows indicating the direction of increasing y.
 
 
+## ref
+- https://en.wikipedia.org/wiki/Slope_field
